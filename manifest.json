@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Arabic work flow",
+  "version": "1.0",
+  "description": "A Chrome extension to enhance Arabic language learning workflow",
+  "permissions": ["tabs"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
